@@ -29,4 +29,4 @@ python3 test_live_anvil.py
 - **Live EVM (Anvil)**: 140/140 PASS (35 × 4 variants) (Shanghai native `.bin`, Cancun native `.bin`, `solc` Yul Shanghai, `solc` Yul Cancun)
 - **Live Solana (Agave 4.4.2)**: 66/66 PASS (33 .ll + 33 .rs) (both `.ll` SBPF v3 and `.rs` SBF)
 
-Built with [Zork](https://github.com/DHOTNetworks/zork).
+Built with [Zork](https://github.com/dhotcore/zork).
