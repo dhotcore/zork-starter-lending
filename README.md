@@ -1,6 +1,6 @@
 # CrossChainLending (Zork Starter Template)
 
-**Live dApp (GitHub Pages):** https://dhotnetworks.github.io/zork-starter-lending/
+**Live dApp (GitHub Pages):** https://dhotcore.github.io/zork-starter-lending/
 
 1-click starter template for Cross-Chain Lending protocols in Zork (collateralized borrow/repay, liquidation branching, note resources, Chainlink automation, String/Bytes market tags).
 
